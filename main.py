@@ -1,7 +1,7 @@
 """One funny line spoken by a pillow defending itself for making its owner late."""
 import os
 
-ENTRY = 'Your Honour, he drooled on me for six straight hours, so yes, I held his head hostage this morning.'
+ENTRY = 'Your Honour, he drooled on me for six straight hours, so yes, I held his head hostage — consider the extra hour my dry-cleaning fee.'
 LIMIT = 160
 
 
@@ -10,6 +10,7 @@ def self_check(text):
     assert 1 <= len(text) <= LIMIT, f"{len(text)} chars, limit is {LIMIT}"
     assert ENTRY.startswith("Your Honour")  # the pillow is defending itself
     assert "\n" not in ENTRY  # a single crisp line
+    assert "dry-cleaning fee" in ENTRY  # the grudge, and the punchline, in one phrase
     return True
 
 
