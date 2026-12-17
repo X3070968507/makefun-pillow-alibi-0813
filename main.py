@@ -11,6 +11,8 @@ def self_check(text):
     assert ENTRY.startswith("Your Honour")  # the pillow is defending itself
     assert "\n" not in ENTRY  # a single crisp line
     assert "dry-cleaning fee" in ENTRY  # the grudge, and the punchline, in one phrase
+    assert "six straight hours" in ENTRY and "extra hour" in ENTRY  # lateness math is explicit
+    assert "held his head hostage" in ENTRY  # the pillow owns the act it is defending
     return True
 
 
